@@ -1,0 +1,10 @@
+HALT: Stops and ends script
+NOP: No operation
+WAIT: Waits seconds (reg_x)
+SETI: Sets one register from the memory to manipulate its value (val_nn)
+LOAD: Loads a value into one register (reg_x, val_nn)
+STORE: Stores the value of reg_x into register I (reg_x)
+READ: Reads the value of register I into a reg_x (reg_x)
+COPY: Copies the value of one register into another(reg_x, reg_y)
+CMP: Compares the values of two registers(reg_x, reg_y)
+JMP: Jumps to an IP unconditionally (val_nn)

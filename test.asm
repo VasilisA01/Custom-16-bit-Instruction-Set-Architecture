@@ -1,29 +1,13 @@
-LOAD V0, 10
 LOAD V1, 3
-NOP
-
-ADD V0, V1
-SUB V0, V1
-MUL V1, V0
-DIV V1, V0
-MOD V1, V0
-
-COPY V2, V0
-SETI 544
-STORE V2
-LOAD V2, 0
-READ V2
-
-CMP V0, V1
-JNE skip_eq
+LOAD V2, 1
 LOAD V3, 1
-skip_eq:
 
-NOP
-CALL sub_fn
+start:
+ADD V2, V3
+CMP V1, V2
+JE end
+JMP  start 
+
+end:
+LOAD V5, 22
 HALT
-
-sub_fn:
-LOAD V4, 77
-RET
-;TEST SUCCEEDED. ABLE TO START PORTING
