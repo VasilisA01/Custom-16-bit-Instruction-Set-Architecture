@@ -43,10 +43,6 @@ while IP < len(memory):
 	#NOP
 		elif sub_op == 0x1:
 			continue
-	#WAIT
-		elif sub_op == 0x2:
-			sleep(registers[reg_x])
-		print(f"Sub_op: {sub_op}")
 	#SETI
 	elif op_type == 0x1:
 		I = addr_nnn
@@ -130,6 +126,7 @@ while IP < len(memory):
 		elif sub_op == 0x4:
 			if registers[reg_y] == 0:
 				print ("ZeroDivisionError")
+				break
 			else:
 				registers[reg_x] = (registers[reg_x] % registers[reg_y]) & 0xFF
 			print(f"Sub_op: {sub_op}")

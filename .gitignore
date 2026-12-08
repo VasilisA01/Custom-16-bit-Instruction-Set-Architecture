@@ -1,2 +1,13 @@
 program.bin
+<<<<<<< HEAD
 virtual.py
+=======
+*.o
+*.obj
+*.out
+*.exe
+build/
+__pycache__/
+*.pyc
+.DS_Store
+>>>>>>> 04c44f0739bd8ed589db405411c05cea0e812b30

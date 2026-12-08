@@ -1,13 +1,12 @@
-LOAD V1, 3
-LOAD V2, 1
-LOAD V3, 1
+LOAD V0, 5
+LOAD V1, 1
 
-start:
-ADD V2, V3
-CMP V1, V2
+count:
+SUB V0, V1
+CMP V0, V3
 JE end
-JMP  start 
+JMP count
 
 end:
-LOAD V5, 22
+LOAD V5, 11
 HALT
